@@ -4,7 +4,7 @@ go 1.27.0
 
 toolchain go1.27.4
 
-require github.com/zalando/go-keyring v0.2.8
+require github.com/zalando/go-keyring v0.2.9
 
 require (
 	github.com/danieljoos/wincred v1.2.3 // indirect
